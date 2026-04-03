@@ -1,0 +1,50 @@
+   37  git add README.md
+   38  git commit -m "first commit"
+   39  git branch -M main
+   40  git remote add origin git@github.com:pedrobertaglia-ai/meu-projeto-ci.git
+   41  ls
+   42  ls -la
+   43  git clone git@github.com:pedrobertaglia-ai/meu-projeto-ci.git
+   44  ls
+   45  cd meu-projeto-ci
+   46  git init
+   47  mkdir .github
+   48  cd .github
+   49  mkdir workflows
+   50  cd workflows
+   51  sudo apt install curl docker.io
+   52  curl -O https://raw.githubusercontent.com/nektos/act/master/install.sh
+   53  sudo bash install.sh
+   54  curl -O https://raw.githubusercontent.com/nektos/act/master/install.sh
+   55  sudo bash install.sh
+   56  dokcer --verison
+   57  ]docker --verison
+   58  docker -v
+   59  act -v
+   60  sudo apt update
+   61  nano 01-hello-local.yml
+   62  cd ..
+   63  cd ,,
+   64  cd ..
+   65  act -l
+   66  curl -O https://raw.githubusercontent.com/nektos/act/master/install.sh
+   67  sudo bash install.sh
+   68  act -v
+   69  curl -O https://raw.githubusercontent.com/nektos/act/master/install.sh
+   70  sudo bash install .sh
+   71  sudo bash install.sh
+   72  sudo mv ./bin/act /usr/local/bin/act
+   73  act -v
+   74  act -l
+   75  act -W .github/workflows/01-hello-local.yml | grep "Iniciando\|Finalizado\|v"
+   76  sudo systemctl start docker.io
+   77  sudo systemctl start docker
+   78  act -W .github/workflows/01-hello-local.yml | grep "Iniciando\|Finalizado\|v"
+   79  cd .github/workflows
+   80  nano 02-pipeline-principal.yml
+   81  cd ..
+   82  act -l
+   83  act -n
+   84  act -W .github/workflows/02-pipeline-principal.yml -P ubuntu-latest=node:slim
+   85  act -j scan-de-seguranca
+   86  history 50 > comandos.txt
